@@ -78,7 +78,7 @@ export default async function ContactPage() {
           </dl>
             <div className="mt-8">
               <p className="eyebrow mb-3">Elsewhere</p>
-              <SocialLinks ids={["linkedin", "github", "youtube", "x", "instagram", "facebook", "devto", "google", "orcid"]} />
+              <SocialLinks ids={["linkedin", "github", "youtube", "x", "instagram", "facebook", "devto", "google", "orcid", "huggingface", "kaggle"]} />
             </div>
         </div>
         <ContactForm />

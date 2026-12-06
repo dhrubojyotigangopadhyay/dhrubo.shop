@@ -29,6 +29,8 @@ export const profile = {
   devto: "https://dev.to/dhrubojyoti",
   google: "https://profile.google.com/@dhruboz",
   orcid: "https://orcid.org/0009-0009-6194-675X",
+  huggingface: "https://huggingface.co/Dhrubog",
+  kaggle: "https://www.kaggle.com/dhruboganguly",
   resumePath: "/Dhrubojyoti_Gangopadhyay_CV.pdf",
   portrait: "/dhrubo-portrait.jpg",
   yearsEnterprise: 16,

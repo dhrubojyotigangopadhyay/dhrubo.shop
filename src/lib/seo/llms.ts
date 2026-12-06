@@ -27,6 +27,8 @@ export function buildLlmsTxt(): string {
     `dev.to: ${profile.devto}`,
     `Google: ${profile.google}`,
     `ORCID: ${profile.orcid}`,
+    `Hugging Face: ${profile.huggingface}`,
+    `Kaggle: ${profile.kaggle}`,
     `Email: ${profile.email}`,
     `Facts last verified: ${profile.verifiedOn}`,
     "",
