@@ -27,6 +27,7 @@ export const profile = {
   instagram: "https://www.instagram.com/dhruboz4u/",
   facebook: "https://www.facebook.com/DhruboZ",
   devto: "https://dev.to/dhrubojyoti",
+  google: "https://profile.google.com/@dhruboz",
   resumePath: "/Dhrubojyoti_Gangopadhyay_CV.pdf",
   portrait: "/dhrubo-portrait.jpg",
   yearsEnterprise: 16,
