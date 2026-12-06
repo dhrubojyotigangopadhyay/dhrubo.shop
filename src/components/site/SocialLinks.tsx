@@ -25,6 +25,18 @@ function GoogleIcon({ size = 18 }: { size?: number }) {
   );
 }
 
+/** ORCID iD monogram (iD in a filled circle). */
+function OrcidIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="11" fill="currentColor" />
+      <text x="12" y="16.2" textAnchor="middle" fontSize="11" fontWeight="700" fontFamily="ui-sans-serif, system-ui, sans-serif" fill="var(--bg)">
+        iD
+      </text>
+    </svg>
+  );
+}
+
 /** dev.to monogram. */
 function DevIcon({ size = 18 }: { size?: number }) {
   return (
@@ -54,6 +66,7 @@ export const SOCIALS: Social[] = [
   { id: "facebook", name: "Facebook", handle: "DhruboZ", href: profile.facebook, icon: <Facebook size={18} /> },
   { id: "devto", name: "dev.to", handle: "dhrubojyoti", href: profile.devto, icon: <DevIcon /> },
   { id: "google", name: "Google", handle: "@dhruboz", href: profile.google, icon: <GoogleIcon /> },
+  { id: "orcid", name: "ORCID", handle: "0009-0009-6194-675X", href: profile.orcid, icon: <OrcidIcon /> },
   { id: "whatsapp", name: "WhatsApp", handle: profile.phoneDisplay, href: profile.whatsapp, icon: <MessageCircle size={18} /> },
   { id: "email", name: "Email", handle: profile.email, href: `mailto:${profile.email}`, icon: <Mail size={18} /> },
 ];

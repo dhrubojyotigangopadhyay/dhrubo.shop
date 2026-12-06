@@ -26,6 +26,7 @@ export function buildLlmsTxt(): string {
     `Facebook: ${profile.facebook}`,
     `dev.to: ${profile.devto}`,
     `Google: ${profile.google}`,
+    `ORCID: ${profile.orcid}`,
     `Email: ${profile.email}`,
     `Facts last verified: ${profile.verifiedOn}`,
     "",
