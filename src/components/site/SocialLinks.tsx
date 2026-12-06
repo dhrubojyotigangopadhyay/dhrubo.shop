@@ -13,6 +13,18 @@ function XIcon({ size = 18 }: { size?: number }) {
   );
 }
 
+/** Google Search profile mark: a plain G, no brand colours. */
+function GoogleIcon({ size = 18 }: { size?: number }) {
+  return (
+    <svg width={size} height={size} viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="11" fill="currentColor" />
+      <text x="12" y="16.4" textAnchor="middle" fontSize="12.5" fontWeight="700" fontFamily="ui-sans-serif, system-ui, sans-serif" fill="var(--bg)">
+        G
+      </text>
+    </svg>
+  );
+}
+
 /** dev.to monogram. */
 function DevIcon({ size = 18 }: { size?: number }) {
   return (
@@ -41,6 +53,7 @@ export const SOCIALS: Social[] = [
   { id: "instagram", name: "Instagram", handle: "@dhruboz4u", href: profile.instagram, icon: <Instagram size={18} /> },
   { id: "facebook", name: "Facebook", handle: "DhruboZ", href: profile.facebook, icon: <Facebook size={18} /> },
   { id: "devto", name: "dev.to", handle: "dhrubojyoti", href: profile.devto, icon: <DevIcon /> },
+  { id: "google", name: "Google", handle: "@dhruboz", href: profile.google, icon: <GoogleIcon /> },
   { id: "whatsapp", name: "WhatsApp", handle: profile.phoneDisplay, href: profile.whatsapp, icon: <MessageCircle size={18} /> },
   { id: "email", name: "Email", handle: profile.email, href: `mailto:${profile.email}`, icon: <Mail size={18} /> },
 ];
